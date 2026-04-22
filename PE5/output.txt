@@ -1,0 +1,5 @@
+Evaluating Custom Test Expressions...
+AST Postorder (RPN): a b c * + 
+AST Postorder (RPN): a b + c * 
+AST Postorder (RPN): 5 3 * 2 - 
+AST Postorder (RPN): x y / z w * + 
